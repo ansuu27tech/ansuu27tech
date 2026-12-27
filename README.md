@@ -1,20 +1,24 @@
-<a href="https://anasbio.vercel.app">
-  <picture>
-    <source media="(max-width: 640px)" srcset="assets/hero-phone.svg">
-    <img src="assets/hero.svg" width="100%" alt="Mohammed Anas. I design and build websites, apps and brands, end to end, and lead PixelMint Studio.">
-  </picture>
-</a>
+<p>
+  <a href="https://anasbio.vercel.app">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/hero-phone.svg">
+      <img src="assets/hero.svg" width="100%" alt="Mohammed Anas. I design and build websites, apps and brands, end to end, and lead PixelMint Studio.">
+    </picture>
+  </a>
+</p>
 
 I'm N. Mohammed Anas, Ansuu to most people: a designer and developer from Ranipet, Tamil Nadu, studying B.Tech in Artificial Intelligence and Data Science. I founded [PixelMint Studio](https://www.pixelmintmvs.tech) in 2024 and lead the team that delivers this work for clients.
 
 ## Selected work
 
-<a href="https://civarchconstruction.com">
-  <picture>
-    <source media="(max-width: 640px)" srcset="assets/civarch-phone.webp">
-    <img src="assets/civarch.webp" width="100%" alt="CIVARCH: a builder's website where the home page draws itself into a real house">
-  </picture>
-</a>
+<p>
+  <a href="https://civarchconstruction.com">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/civarch-phone.webp">
+      <img src="assets/civarch.webp" width="100%" alt="CIVARCH: a builder's website where the home page draws itself into a real house">
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   <a href="https://archidraft.draughtsmanstudio.com"><img src="assets/archidraft.webp" width="411" alt="Archi Draft: drawing workflow on web and Android"></a>
@@ -38,12 +42,14 @@ I'm N. Mohammed Anas, Ansuu to most people: a designer and developer from Ranipe
 
 <br>
 
-<a href="https://anasbio.vercel.app/#contact">
-  <picture>
-    <source media="(max-width: 640px)" srcset="assets/contact-phone.svg">
-    <img src="assets/contact.svg" width="100%" alt="Let's build something worth remembering. Contact me.">
-  </picture>
-</a>
+<p>
+  <a href="https://anasbio.vercel.app/#contact">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/contact-phone.svg">
+      <img src="assets/contact.svg" width="100%" alt="Let's build something worth remembering. Contact me.">
+    </picture>
+  </a>
+</p>
 
 <p align="center">
   <a href="https://anasbio.vercel.app"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio"></a>
