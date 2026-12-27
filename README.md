@@ -2,12 +2,22 @@
   <a href="https://anasbio.vercel.app">
     <picture>
       <source media="(max-width: 640px)" srcset="assets/hero-phone.svg">
-      <img src="assets/hero.svg" width="100%" alt="Mohammed Anas. I design and build websites, apps and brands, end to end, and lead PixelMint Studio.">
+      <img src="assets/hero.svg" width="100%" alt="Hello, I'm N. Mohammed Anas. AI and Data Science. Blending AI thinking with clean design to build ideas that stand out.">
     </picture>
   </a>
 </p>
-
-I'm N. Mohammed Anas, Ansuu to most people: a designer and developer from Ranipet, Tamil Nadu, studying B.Tech in Artificial Intelligence and Data Science. I founded [PixelMint Studio](https://www.pixelmintmvs.tech) in 2024 and lead the team that delivers this work for clients.
+<p>
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/about-phone.svg">
+    <img src="assets/about.svg" width="100%" alt="From Ranipet, Tamil Nadu. I study B.Tech AI and Data Science, lead PixelMint Studio MVS, and build websites, apps and brands. Tools: Next.js, React, TypeScript, Figma, Flutter, Firebase, Python, Three.js, GSAP, Cloudflare, Supabase, Postgres, Tailwind, JavaScript and Vercel.">
+  </picture>
+</p>
+<p>
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/skills-phone.svg">
+    <img src="assets/skills.svg" width="100%" alt="AI and data: Python, machine learning, data analysis, NLP, automation. Engineering: React and Next.js, TypeScript, Flutter, Cloudflare, Three.js. Creative: UI/UX design, branding, graphic design, motion, Figma. Strategy: digital marketing, social media, content, analytics, growth.">
+  </picture>
+</p>
 
 ## Selected work
 
@@ -19,20 +29,31 @@ I'm N. Mohammed Anas, Ansuu to most people: a designer and developer from Ranipe
     </picture>
   </a>
 </p>
-
 <p align="center">
   <a href="https://archidraft.draughtsmanstudio.com"><img src="assets/archidraft.webp" width="411" alt="Archi Draft: drawing workflow on web and Android"></a>
-  <a href="https://www.draughtsmanstudio.com"><img src="assets/draughtsman.webp" width="411" alt="Draughtsman: architecture firm website"></a>
+  <a href="https://www.draughtsmanstudio.com"><img src="assets/draughtsman.webp" width="411" alt="Draughtsman Studio: architecture firm website"></a>
   <a href="https://www.ssbuildersmvs.com"><img src="assets/ssbuilders.webp" width="411" alt="SS Builders: construction company website"></a>
-  <a href="https://www.pixelmintmvs.tech"><img src="assets/pixelmint.webp" width="411" alt="PixelMint Studio: my studio's own website"></a>
+  <a href="https://anasbio.vercel.app/work/archidraft"><img src="assets/pixmint.webp" width="411" alt="PIXMINT Bot: AI assistant inside Archi Draft"></a>
+</p>
+<p>
+  <a href="https://www.pixelmintmvs.tech">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/studio-phone.webp">
+      <img src="assets/studio.webp" width="100%" alt="PixelMint Studio MVS: my own studio. We design, build and brand for clients, from first idea to launch.">
+    </picture>
+  </a>
 </p>
 
-## What I build with
+## Experience
 
-<picture>
-  <source media="(max-width: 640px)" srcset="assets/tools-phone.svg">
-  <img src="assets/tools.svg" width="100%" alt="Next.js, React, TypeScript, Three.js, GSAP, Flutter, Firebase, Cloudflare, Supabase, Postgres, Tailwind, JavaScript, Python, Figma and Vercel">
-</picture>
+<p>
+  <a href="https://anasbio.vercel.app/#about">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/experience-phone.svg">
+      <img src="assets/experience.svg" width="100%" alt="2024 to now: Founder and Creative Director, PixelMint Studio MVS. 2024: E-book Author. 2023 to 2024: Freelance Developer. Beside it, my ID card with a code that opens my portfolio.">
+    </picture>
+  </a>
+</p>
 
 ## Recognition
 
@@ -46,11 +67,10 @@ I'm N. Mohammed Anas, Ansuu to most people: a designer and developer from Ranipe
   <a href="https://anasbio.vercel.app/#contact">
     <picture>
       <source media="(max-width: 640px)" srcset="assets/contact-phone.svg">
-      <img src="assets/contact.svg" width="100%" alt="Let's build something worth remembering. Contact me.">
+      <img src="assets/contact.svg" width="100%" alt="Let's build something extraordinary. Contact me.">
     </picture>
   </a>
 </p>
-
 <p align="center">
   <a href="https://anasbio.vercel.app"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mohammed-anas-30110b35b"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>
