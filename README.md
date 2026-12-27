@@ -10,7 +10,7 @@
   <a href="https://github.com/ansuu27tech">
     <img src="https://img.shields.io/badge/GitHub-070B16?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1020" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/mohammed-anas-30110b35">
+  <a href="https://www.linkedin.com/in/mohammed-anas-30110b35b">
     <img src="https://img.shields.io/badge/LinkedIn-070B16?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1020" alt="LinkedIn" />
   </a>
   <a href="https://x.com/anas_moham80856">
@@ -30,10 +30,10 @@
 <br />
 
 <div align="center">
-  <a href="https://pixelmint-studio-delta.vercel.app/">
+  <a href="https://www.pixelmintmvs.tech/">
     <img src="https://img.shields.io/badge/PixelMint_Studio-070B16?style=for-the-badge&logo=framer&logoColor=247BFF&labelColor=0B1020" alt="Studio Website" />
   </a>
-  <a href="https://www.instagram.com/_pixelmint_studio/">
+  <a href="https://www.instagram.com/pixelmintstudio_mvs/">
     <img src="https://img.shields.io/badge/Studio_Instagram-070B16?style=for-the-badge&logo=instagram&logoColor=247BFF&labelColor=0B1020" alt="Studio Instagram" />
   </a>
 </div>

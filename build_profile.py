@@ -3,7 +3,7 @@ import os
 
 def build_svg():
     width = 832
-    height = 3700
+    height = 3200
 
     # Read the portrait image as base64
     with open('images/id.png', 'rb') as f:
@@ -333,32 +333,23 @@ def build_svg():
         <text x="0" y="0" class="text-mono" font-size="10" font-weight="700" letter-spacing="2px">EXPERIENCE</text>
 
         <g transform="translate(0, 30)">
-            <path d="M 140 10 L 140 260" class="timeline-line" />
+            <path d="M 140 10 L 140 180" class="timeline-line" />
             <!-- Animated Flow Line -->
             <rect x="139" y="10" width="2" height="60" fill="url(#sheen)" rx="1">
-                <animate attributeName="y" values="10; 220; 10" dur="6s" repeatCount="indefinite" />
+                <animate attributeName="y" values="10; 140; 10" dur="6s" repeatCount="indefinite" />
             </rect>
 
             <!-- 1 -->
             <g transform="translate(0, 0)">
-                <text x="0" y="24" class="text-mono-red" font-size="11">2026 — PRESENT</text>
+                <text x="0" y="24" class="text-mono-red" font-size="11">2024 — PRESENT</text>
                 <circle cx="140" cy="20" r="5" class="dot-red" />
-                <rect x="170" y="0" width="540" height="60" class="card" rx="8" />
-                <text x="190" y="24" class="text-white" font-size="16" font-weight="700">DIGITAL MARKETING STRATEGIST</text>
-                <text x="190" y="44" class="text-muted" font-size="13">DRAUGHTSMAN STUDIO</text>
-            </g>
-
-            <!-- 2 -->
-            <g transform="translate(0, 80)">
-                <text x="0" y="24" class="text-mono" font-size="11">2024 — PRESENT</text>
-                <circle cx="140" cy="20" r="5" class="dot" />
                 <rect x="170" y="0" width="540" height="60" class="card" rx="8" />
                 <text x="190" y="24" class="text-white" font-size="16" font-weight="700">FOUNDER &amp; CREATIVE DIRECTOR</text>
                 <text x="190" y="44" class="text-muted" font-size="13">PIXELMINT STUDIO MVS</text>
             </g>
 
-            <!-- 3 -->
-            <g transform="translate(0, 160)">
+            <!-- 2 -->
+            <g transform="translate(0, 80)">
                 <text x="100" y="24" class="text-mono" fill="#8B95A7" font-size="11">2024</text>
                 <circle cx="140" cy="20" r="4" class="dot" fill="#8B95A7" />
                 <rect x="170" y="0" width="540" height="60" class="card" rx="8" />
@@ -366,8 +357,8 @@ def build_svg():
                 <text x="190" y="44" class="text-muted" font-size="13">DIGITAL PUBLICATION</text>
             </g>
 
-            <!-- 4 -->
-            <g transform="translate(0, 240)">
+            <!-- 3 -->
+            <g transform="translate(0, 160)">
                 <text x="44" y="24" class="text-mono" fill="#8B95A7" font-size="11">2023 — 2024</text>
                 <circle cx="140" cy="20" r="4" class="dot" fill="#8B95A7" />
                 <rect x="170" y="0" width="540" height="60" class="card" rx="8" />
@@ -380,83 +371,62 @@ def build_svg():
     <!-- ========================================== -->
     <!-- PROJECTS SECTION -->
     <!-- ========================================== -->
-    <g transform="translate(60, 1660)">
+    <g transform="translate(60, 1580)">
         <text x="0" y="0" class="text-mono" font-size="10" font-weight="700" letter-spacing="2px">SELECTED WORK</text>
 
         <g transform="translate(0, 25)">
-            <!-- Row 1 -->
             <g transform="translate(0, 0)"><g class="bob-2">
                 <rect width="225" height="150" class="card" rx="8" />
-                <text x="20" y="30" class="text-white" font-size="15" font-weight="700">MINDMAP AI</text>
-                <text x="20" y="55" class="text-muted" font-size="13">Intelligent Knowledge</text>
-                <text x="20" y="75" class="text-muted" font-size="13">Graph Builder</text>
-                <rect x="20" y="95" width="20" height="2" fill="#247BFF" />
-                <text x="20" y="125" class="text-mono-red" font-size="9">MACHINE LEARNING · NLP</text>
+                <text x="20" y="30" class="text-white" font-size="15" font-weight="700">CIVARCH</text>
+                <text x="20" y="55" class="text-muted" font-size="13">Construction &amp;</text>
+                <text x="20" y="75" class="text-muted" font-size="13">Associates Website</text>
+                <rect x="20" y="95" width="20" height="2" fill="#FF354F" />
+                <text x="20" y="125" class="text-mono-red" font-size="9">NEXT.JS · THREE.JS</text>
             </g></g>
 
             <g transform="translate(243, 0)"><g class="bob-1">
                 <rect width="225" height="150" class="card" rx="8" />
-                <text x="20" y="30" class="text-white" font-size="15" font-weight="700">PULSE ANALYTICS</text>
-                <text x="20" y="55" class="text-muted" font-size="13">Real-Time Social</text>
-                <text x="20" y="75" class="text-muted" font-size="13">Sentiment Dashboard</text>
+                <text x="20" y="30" class="text-white" font-size="15" font-weight="700">ARCHI DRAFT</text>
+                <text x="20" y="55" class="text-muted" font-size="13">Drawing Workflow</text>
+                <text x="20" y="75" class="text-muted" font-size="13">Web &amp; Android App</text>
                 <rect x="20" y="95" width="20" height="2" fill="#247BFF" />
-                <text x="20" y="125" class="text-mono" font-size="9">REAL-TIME CHARTS · API</text>
+                <text x="20" y="125" class="text-mono" font-size="9">REACT · FLUTTER · FIREBASE</text>
             </g></g>
 
             <g transform="translate(486, 0)"><g class="bob-3">
                 <rect width="225" height="150" class="card" rx="8" />
-                <text x="20" y="30" class="text-white" font-size="15" font-weight="700">AURA HEALTH</text>
-                <text x="20" y="55" class="text-muted" font-size="13">Personalized AI</text>
-                <text x="20" y="75" class="text-muted" font-size="13">Wellness Companion</text>
-                <rect x="20" y="95" width="20" height="2" fill="#FF354F" />
-                <text x="20" y="125" class="text-mono" font-size="9">LLM · MOBILE UX</text>
-            </g></g>
-
-            <!-- Row 2 -->
-            <g transform="translate(0, 168)"><g class="bob-3">
-                <rect width="225" height="150" class="card" rx="8" />
-                <text x="20" y="30" class="text-white" font-size="15" font-weight="700">GRIDFORGE</text>
-                <text x="20" y="55" class="text-muted" font-size="13">No-Code Data</text>
-                <text x="20" y="75" class="text-muted" font-size="13">Pipeline Builder</text>
-                <rect x="20" y="95" width="20" height="2" fill="#FF354F" />
-                <text x="20" y="125" class="text-mono" font-size="9">DRAG &amp; DROP · ETL</text>
-            </g></g>
-
-            <g transform="translate(243, 168)"><g class="bob-2">
-                <rect width="225" height="150" class="card" rx="8" />
-                <text x="20" y="30" class="text-white" font-size="15" font-weight="700">SYNTHWAVE FM</text>
-                <text x="20" y="55" class="text-muted" font-size="13">Generative AI</text>
-                <text x="20" y="75" class="text-muted" font-size="13">Music Experience</text>
+                <text x="20" y="30" class="text-white" font-size="15" font-weight="700">PIXMINT BOT</text>
+                <text x="20" y="55" class="text-muted" font-size="13">AI Assistant inside</text>
+                <text x="20" y="75" class="text-muted" font-size="13">Archi Draft</text>
                 <rect x="20" y="95" width="20" height="2" fill="#247BFF" />
-                <text x="20" y="125" class="text-mono" font-size="9">GENERATIVE AI · AUDIO</text>
+                <text x="20" y="125" class="text-mono" font-size="9">FLUTTER · AI</text>
             </g></g>
 
-            <g transform="translate(486, 168)"><g class="bob-1">
+            <g transform="translate(0, 168)"><g class="bob-3">
                 <rect width="225" height="150" class="card" rx="8" />
                 <text x="20" y="30" class="text-white" font-size="15" font-weight="700">DRAUGHTSMAN</text>
                 <text x="20" y="55" class="text-muted" font-size="13">Architectural Firm</text>
                 <text x="20" y="75" class="text-muted" font-size="13">Official Website</text>
                 <rect x="20" y="95" width="20" height="2" fill="#247BFF" />
-                <text x="20" y="125" class="text-mono" font-size="9">NEXT.JS · WEB DESIGN</text>
+                <text x="20" y="125" class="text-mono" font-size="9">REACT · VITE · THREE.JS</text>
             </g></g>
-            
-            <!-- Row 3 -->
-            <g transform="translate(0, 336)"><g class="bob-1">
+
+            <g transform="translate(243, 168)"><g class="bob-2">
                 <rect width="225" height="150" class="card" rx="8" />
                 <text x="20" y="30" class="text-white" font-size="15" font-weight="700">SS BUILDERS</text>
                 <text x="20" y="55" class="text-muted" font-size="13">Construction &amp;</text>
                 <text x="20" y="75" class="text-muted" font-size="13">Builders Website</text>
-                <rect x="20" y="95" width="20" height="2" fill="#247BFF" />
-                <text x="20" y="125" class="text-mono" font-size="9">JAVA · HTML · CSS</text>
+                <rect x="20" y="95" width="20" height="2" fill="#FF354F" />
+                <text x="20" y="125" class="text-mono-red" font-size="9">HTML · CSS · JAVASCRIPT</text>
             </g></g>
 
-            <g transform="translate(243, 336)"><g class="bob-3">
+            <g transform="translate(486, 168)"><g class="bob-1">
                 <rect width="225" height="150" class="card" rx="8" />
-                <text x="20" y="30" class="text-white" font-size="15" font-weight="700">ARCHIDRAFT</text>
-                <text x="20" y="55" class="text-muted" font-size="13">Project Workflow</text>
-                <text x="20" y="75" class="text-muted" font-size="13">Platform</text>
+                <text x="20" y="30" class="text-white" font-size="15" font-weight="700">PIXELMINT STUDIO</text>
+                <text x="20" y="55" class="text-muted" font-size="13">Official Studio</text>
+                <text x="20" y="75" class="text-muted" font-size="13">Website</text>
                 <rect x="20" y="95" width="20" height="2" fill="#247BFF" />
-                <text x="20" y="125" class="text-mono" font-size="9">FLUTTER · FIREBASE</text>
+                <text x="20" y="125" class="text-mono" font-size="9">NEXT.JS · WEB DESIGN</text>
             </g></g>
         </g>
     </g>
@@ -464,7 +434,7 @@ def build_svg():
     <!-- ========================================== -->
     <!-- PIXELMINT STUDIO SECTION -->
     <!-- ========================================== -->
-    <g transform="translate(60, 2240)">
+    <g transform="translate(60, 1992)">
         <text x="0" y="0" class="text-mono" font-size="10" font-weight="700" letter-spacing="2px">FOUNDER / STUDIO</text>
 
         <g transform="translate(0, 25)">
@@ -511,7 +481,7 @@ def build_svg():
     <!-- ========================================== -->
     <!-- DIGITAL ID SECTION -->
     <!-- ========================================== -->
-    <g transform="translate(60, 2560)">
+    <g transform="translate(60, 2312)">
         <text x="0" y="0" class="text-mono" font-size="10" font-weight="700" letter-spacing="2px">DIGITAL ID</text>
         
         <g transform="translate(0, 30)">
@@ -594,7 +564,7 @@ def build_svg():
     <!-- ========================================== -->
     <!-- CONNECT SECTION -->
     <!-- ========================================== -->
-    <g transform="translate(60, 3140)">
+    <g transform="translate(60, 2892)">
         <text x="0" y="0" class="text-mono" font-size="10" font-weight="700" letter-spacing="2px">CONNECT</text>
 
         <g transform="translate(0, 30)">
@@ -609,7 +579,7 @@ def build_svg():
 
             <g transform="translate(0, 150)">
                 <rect x="0" y="0" width="712" height="1" fill="rgba(255,255,255,0.06)" />
-                <text x="0" y="30" class="text-muted" font-size="12">GitHub: ansuu27tech   ·   LinkedIn: mohammed-anas-30110b35   ·   Email: mohdanas53n@gmail.com</text>
+                <text x="0" y="30" class="text-muted" font-size="12">GitHub: ansuu27tech   ·   LinkedIn: mohammed-anas-30110b35b   ·   Email: mohdanas53n@gmail.com</text>
                 <text x="0" y="50" class="text-muted" font-size="12">Studio: PixelMint Studio MVS   ·   Instagram: @ansuu__._   ·   X: @anas_moham80856</text>
             </g>
         </g>
